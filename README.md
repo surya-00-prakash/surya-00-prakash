@@ -1,7 +1,7 @@
 
 # Hi, I'm Surya Prakash 👋
 
-**Data Scientist | Python, SQL, Machine Learning, Forecasting | Food Delivery, Mobility, Manufacturing & Supply Chain**
+**Data Scientist | Python, SQL, Machine Learning, Forecasting | Data Analyst experience at Flipkart (Instakart) | Seeking Full-time Roles**
 
 I'm a data scientist with hands-on data analysis experience in e-commerce logistics (Flipkart) and omnichannel retail (Apna Mart). I turn messy operational data into live reports and decisions, and I apply Python and machine learning to problems like delivery time (ETA) prediction, demand forecasting and customer segmentation. My focus is data science for food delivery, mobility, manufacturing and supply chain.
 
@@ -74,4 +74,4 @@ English · Hindi
 
 ## 🤝 Let's connect
 
-I'm open to **data science and data analyst roles** in food delivery, mobility, manufacturing, supply chain, e-commerce and logistics. If you're hiring, or working on similar problems, I'd love to hear from you on [LinkedIn](https://linkedin.com/in/suryprakash) or by [email](mailto:surya9546160827@gmail.com).
+I'm looking for a **full-time data science role** (and take freelance data projects) in food delivery, mobility, manufacturing, supply chain, e-commerce and logistics. If you're hiring, or working on similar problems, I'd love to hear from you on [LinkedIn](https://linkedin.com/in/suryprakash) or by [email](mailto:surya9546160827@gmail.com).
