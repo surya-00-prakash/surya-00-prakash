@@ -1,0 +1,76 @@
+
+# Hi, I'm Surya Prakash 👋
+
+**Data Scientist | Python, SQL, Machine Learning, Forecasting | Food Delivery, Mobility, Manufacturing & Supply Chain**
+
+I'm a data scientist with hands-on data analysis experience in e-commerce logistics (Flipkart) and omnichannel retail (Apna Mart). I turn messy operational data into live reports and decisions, and I apply Python and machine learning to problems like delivery time (ETA) prediction, demand forecasting and customer segmentation. My focus is data science for food delivery, mobility, manufacturing and supply chain.
+
+📍 Hazaribagh, Jharkhand, India
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-suryprakash-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/suryprakash)
+[![Email](https://img.shields.io/badge/Email-surya9546160827@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:surya9546160827@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91%207091567500-25D366?logo=whatsapp&logoColor=white)](tel:+917091567500)
+
+---
+
+## 🔍 What I bring
+
+Most data science portfolios start from a clean dataset. Mine starts from the warehouse floor. I have first-hand experience of dispatch, hub, dark store and retail operations, so I know where the data comes from and what the business needs from it.
+
+- **Built a live Excel / Google Sheets MIS system** tracking **116 delivery agents** and **1,000+ parcels per week**, replacing manual tracking. Management adopted it within two weeks.
+- **Reduced theft, damage and loss incidents by 15%** through tracking protocols, accountability checks and monitoring exceptions in the data.
+- **Improved reporting efficiency by 30%** by compiling last-mile KPI reports for regional logistics teams.
+
+---
+
+## 🛠️ Skills
+
+| Area | Tools |
+|---|---|
+| **Programming & Data** | Python (basic), SQL, pandas, NumPy |
+| **Machine Learning & Statistics** | scikit-learn, regression, classification, time-series forecasting, descriptive statistics, A/B testing basics |
+| **Visualization & Reporting** | Excel (advanced), Google Sheets, Google Sheets Macros, MIS & KPI dashboards, Power BI / Tableau, Matplotlib / Seaborn |
+| **Tools** | Jupyter, Git / GitHub, Microsoft Office, Google Workspace, AI productivity tools |
+| **Domain focus** | Food delivery, mobility, manufacturing, supply chain |
+| **Domain experience** | Last-mile delivery, dispatch operations, inventory flow, dark store operations, retail sales, KPI tracking, data auditing |
+
+---
+## 📊 Projects
+
+Small data science apps built on logistics and supply chain problems. Each one runs in VS Code in a few minutes. The data is **simulated**, and each README says so.
+
+| Project | What it does |
+|---|---|
+| [Dark store demand forecasting](https://github.com/surya-00-prakash/dark-store-) | Forecasts daily product demand and hourly orders, with an order-quantity and staffing suggestion |
+| [E-commerce customer analytics](https://github.com/surya-00-prakash/E-com) | RFM + KMeans customer segments and order return-risk prediction |
+| [Inventory and supplier risk](https://github.com/surya-00-prakash/inventory) | Predicts late supplier deliveries and the chance a product runs out of stock |
+| [Delivery ETA predictor](https://github.com/surya-00-prakash/EtA) | Predicts last-mile delivery time |
+| [Ride demand and fare](https://github.com/surya-00-prakash/Rider) | Forecasts ride requests by zone and hour and estimates fares with surge pricing |
+
+**Stack:** Python, pandas, scikit-learn, Streamlit
+
+
+## 💼 Experience
+
+**Hub Assistant, Operations & Reporting (Data Analysis & MIS)** · Flipkart (Instakart Services), Last-Mile Delivery Hub, Hazaribagh · *2025 – Present*
+Hands-on data analyst work: built and run a live MIS system for 116 delivery agents, analysed delivery, staff performance and inventory data for 1,000+ parcels per week, tracked down data discrepancies, compiled KPI reports for regional teams, and reduced loss incidents by 15%.
+
+**Customer Service Associate** · Apna Mart (Omnichannel Retail Store) · *Jun 2024 – Aug 2025*
+Worked in an omnichannel retail store, analysing store sales data to track performance and trends, running inventory audits and loss-prevention checks to keep stock records accurate, and leading telecalling campaigns for discounts, new arrivals and seasonal offers that increased repeat business.
+
+---
+
+## 🎓 Education
+
+**B.Sc. in Zoology** (2022 – 2026) · Markham College, Vinoba Bhave University, Hazaribagh
+
+---
+
+## 🌐 Languages
+English · Hindi
+
+---
+
+## 🤝 Let's connect
+
+I'm open to **data science and data analyst roles** in food delivery, mobility, manufacturing, supply chain, e-commerce and logistics. If you're hiring, or working on similar problems, I'd love to hear from you on [LinkedIn](https://linkedin.com/in/suryprakash) or by [email](mailto:surya9546160827@gmail.com).
