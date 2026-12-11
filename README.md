@@ -39,22 +39,22 @@ Most data science portfolios start from a clean dataset. Mine starts from the wa
 ---
 ## 📊 Projects
 
-### Real-data project
+### Projects on real, public data
 
 | Project | What it does |
 |---|---|
-| [Olist late-delivery prediction](https://github.com/surya-00-prakash/olist-late-delivery-prediction) | **Real data** (about 96,000 Brazilian e-commerce orders): how often orders arrive late, how it hurts reviews, and a model that flags risky orders right after payment, validated on future data |
+| [Olist late-delivery prediction](https://github.com/surya-00-prakash/olist-late-delivery-prediction) | About 96,000 real marketplace orders: how often orders arrive late, how it hurts reviews, and a model that flags risky orders right after payment, validated on future data |
+| [E-commerce customer analytics](https://github.com/surya-00-prakash/ecommerce-customer-analytics) | Real Olist data: customer segments (RFM + KMeans) and a bad-review risk model. Orders 7+ days late get a 1-2 star review 79% of the time **[▶ Live app](https://surya-ecommerce-analytics.streamlit.app)** |
+| [Marketplace demand forecasting](https://github.com/surya-00-prakash/dark-store-demand-forecasting) | Real Olist data: 7-day demand forecast per category (15% better than copying last week) and hourly staffing **[▶ Live app](https://surya-dark-store-forecast.streamlit.app)** |
+| [Seller (supplier) risk](https://github.com/surya-00-prakash/inventory-supplier-risk) | Real Olist data: seller scorecard and a model that flags late hand-offs to the carrier **[▶ Live app](https://surya-inventory-supplier-risk.streamlit.app)** |
+| [Food delivery ETA predictor](https://github.com/surya-00-prakash/delivery-eta-predictor) | Public Kaggle dataset of 45,593 Indian food-delivery orders: cleaning, model comparison, error 3.1 min vs 7.6 min for a plain average **[▶ Live app](https://surya-delivery-eta.streamlit.app)** |
 
-### Simulated-data projects
+### Simulated-data projects (clearly labelled in each README)
 
-Small data science apps built on logistics and supply chain problems. Each one runs in VS Code in a few minutes. The data is **simulated**, and each README says so.
+Built to practise end-to-end apps on problems from my own work where real data is private.
 
 | Project | What it does |
 |---|---|
-| [Dark store demand forecasting](https://github.com/surya-00-prakash/dark-store-demand-forecasting) | Forecasts daily product demand and hourly orders, with an order-quantity and staffing suggestion **[▶ Live app](https://surya-dark-store-forecast.streamlit.app)** |
-| [E-commerce customer analytics](https://github.com/surya-00-prakash/ecommerce-customer-analytics) | RFM + KMeans customer segments and order return-risk prediction **[▶ Live app](https://surya-ecommerce-analytics.streamlit.app)** |
-| [Inventory and supplier risk](https://github.com/surya-00-prakash/inventory-supplier-risk) | Predicts late supplier deliveries and the chance a product runs out of stock **[▶ Live app](https://surya-inventory-supplier-risk.streamlit.app)** |
-| [Delivery ETA predictor](https://github.com/surya-00-prakash/delivery-eta-predictor) | Predicts last-mile delivery time **[▶ Live app](https://surya-delivery-eta.streamlit.app)** |
 | [Hub closing-time predictor](https://github.com/surya-00-prakash/hub-closing-time-predictor) | Predicts hub closing time and delivery-agent workload for a logistics hub **[▶ Live app](https://surya-closing-time-predictor.streamlit.app)** |
 | [Ride demand and fare](https://github.com/surya-00-prakash/ride-demand-fare) | Forecasts ride requests by zone and hour and estimates fares with surge pricing **[▶ Live app](https://surya-ride-demand-fare.streamlit.app)** |
 
