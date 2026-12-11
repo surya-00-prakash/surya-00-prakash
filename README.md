@@ -37,6 +37,14 @@ Most data science portfolios start from a clean dataset. Mine starts from the wa
 ---
 ## 📊 Projects
 
+### Real-data project
+
+| Project | What it does |
+|---|---|
+| [Olist late-delivery prediction](https://github.com/surya-00-prakash/olist-late-delivery-prediction) | **Real data** (about 96,000 Brazilian e-commerce orders): how often orders arrive late, how it hurts reviews, and a model that flags risky orders right after payment, validated on future data |
+
+### Simulated-data projects
+
 Small data science apps built on logistics and supply chain problems. Each one runs in VS Code in a few minutes. The data is **simulated**, and each README says so.
 
 | Project | What it does |
