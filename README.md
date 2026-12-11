@@ -3,7 +3,7 @@
 
 **Data Scientist | Python, SQL, Machine Learning, Forecasting | Data Analyst experience at Flipkart (Instakart) | Seeking Full-time Roles**
 
-I'm a data scientist with hands-on data analysis experience in e-commerce logistics (Flipkart) and omnichannel retail (Apna Mart). I turn messy operational data into live reports and decisions, and I apply Python and machine learning to problems like delivery time (ETA) prediction, demand forecasting and customer segmentation. My focus is data science for food delivery, mobility, manufacturing and supply chain.
+I'm a data scientist with a life-science background (B.Sc. Zoology) and hands-on data analysis experience in e-commerce logistics (Flipkart) and omnichannel retail (Apna Mart). I turn messy operational data into live reports and decisions, and I apply Python and machine learning to problems like delivery time (ETA) prediction, demand forecasting and customer segmentation. My focus is data science for food delivery, mobility, manufacturing and supply chain. I'm also interested in applying data science to biological data (bioinformatics).
 
 📍 Hazaribagh, Jharkhand, India
 
