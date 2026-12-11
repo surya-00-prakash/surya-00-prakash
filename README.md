@@ -49,12 +49,12 @@ Small data science apps built on logistics and supply chain problems. Each one r
 
 | Project | What it does |
 |---|---|
-| [Dark store demand forecasting](https://github.com/surya-00-prakash/dark-store-demand-forecasting) | Forecasts daily product demand and hourly orders, with an order-quantity and staffing suggestion |
-| [E-commerce customer analytics](https://github.com/surya-00-prakash/ecommerce-customer-analytics) | RFM + KMeans customer segments and order return-risk prediction |
-| [Inventory and supplier risk](https://github.com/surya-00-prakash/inventory-supplier-risk) | Predicts late supplier deliveries and the chance a product runs out of stock |
-| [Delivery ETA predictor](https://github.com/surya-00-prakash/delivery-eta-predictor) | Predicts last-mile delivery time |
-| [Hub closing-time predictor](https://github.com/surya-00-prakash/hub-closing-time-predictor) | Predicts hub closing time and delivery-agent workload for a logistics hub |
-| [Ride demand and fare](https://github.com/surya-00-prakash/ride-demand-fare) | Forecasts ride requests by zone and hour and estimates fares with surge pricing |
+| [Dark store demand forecasting](https://github.com/surya-00-prakash/dark-store-demand-forecasting) | Forecasts daily product demand and hourly orders, with an order-quantity and staffing suggestion **[▶ Live app](https://surya-dark-store-forecast.streamlit.app)** |
+| [E-commerce customer analytics](https://github.com/surya-00-prakash/ecommerce-customer-analytics) | RFM + KMeans customer segments and order return-risk prediction **[▶ Live app](https://surya-ecommerce-analytics.streamlit.app)** |
+| [Inventory and supplier risk](https://github.com/surya-00-prakash/inventory-supplier-risk) | Predicts late supplier deliveries and the chance a product runs out of stock **[▶ Live app](https://surya-inventory-supplier-risk.streamlit.app)** |
+| [Delivery ETA predictor](https://github.com/surya-00-prakash/delivery-eta-predictor) | Predicts last-mile delivery time **[▶ Live app](https://surya-delivery-eta.streamlit.app)** |
+| [Hub closing-time predictor](https://github.com/surya-00-prakash/hub-closing-time-predictor) | Predicts hub closing time and delivery-agent workload for a logistics hub **[▶ Live app](https://surya-closing-time-predictor.streamlit.app)** |
+| [Ride demand and fare](https://github.com/surya-00-prakash/ride-demand-fare) | Forecasts ride requests by zone and hour and estimates fares with surge pricing **[▶ Live app](https://surya-ride-demand-fare.streamlit.app)** |
 
 **Stack:** Python, pandas, scikit-learn, Streamlit
 
