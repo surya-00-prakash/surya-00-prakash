@@ -7,6 +7,8 @@ I'm a data scientist with a life-science background (B.Sc. Zoology) and hands-on
 
 📍 Hazaribagh, Jharkhand, India
 
+🔎 *Surya Prakash, data scientist and data analyst in Hazaribagh, Jharkhand, India. Python, SQL, machine learning, forecasting, Streamlit apps, bioinformatics interest. Open to full-time data science roles.*
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-suryprakash-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/suryprakash)
 [![Email](https://img.shields.io/badge/Email-surya9546160827@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:surya9546160827@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-%2B91%207091567500-25D366?logo=whatsapp&logoColor=white)](tel:+917091567500)
